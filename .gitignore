@@ -1,0 +1,11 @@
+# Секреты — никогда не пушить
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
